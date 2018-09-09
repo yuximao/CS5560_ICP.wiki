@@ -13,3 +13,8 @@
 ![](https://github.com/yuximao/CS5560_ICP/blob/master/ICP3/IMG/wordnet4.PNG)
 ![](https://github.com/yuximao/CS5560_ICP/blob/master/ICP3/IMG/wordnet5.PNG)
 ![](https://github.com/yuximao/CS5560_ICP/blob/master/ICP3/IMG/w6.PNG)
+
+
+
+### The link to the code:
+https://github.com/yuximao/CS5560_ICP/tree/master/ICP3
